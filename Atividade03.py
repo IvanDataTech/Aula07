@@ -1,6 +1,8 @@
 #Métodos de Adição
 frutas = ["Maçã", "Banana", "Laranja", 10, 5.5]
 print(frutas)
+
+print(frutas[1:5])
 #Append(item) adiciona o item ao FINAL da lista
 frutas.append("Morango")
 print(frutas)
